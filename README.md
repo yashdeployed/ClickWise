@@ -3,7 +3,7 @@
 Well my website **ClickWise** is a responsive, single-page website; It's basically my fictional cybersecurity firm offering penetration testing, cloud security reviews and incident response. Built with plain **HTML, CSS and vanilla JavaScript**, with no frameworks, libraries or build tools.
 
 > **Student:** Yashwant Raj Yadav  | **Course:** Web Development
-> **Live demo:** https://yash_deployed.github.io/ClickWise/ 
+> **Live demo:** https://yashdeployed.github.io/ClickWise/ 
 
 ![ClickWise screenshot](assets/screenshot.png)
 <!-- Take a screenshot of your site, save it as assets/screenshot.png, or delete the line above. -->
